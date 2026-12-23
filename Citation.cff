@@ -1,68 +1,109 @@
 cff-version: 1.2.0
-message: >
-  If you use CUFSM, please cite the software using the reference below. 
-  Additionally, consider citing the related academic papers.
-title: CUFSM
-version: 5.66
-https://doi.org/10.5281/zenodo.17771486  # Zenodo DOI at next new release
+message: >-
+  If you use CUFSM, please cite the software using the metadata below.
+  Additionally, consider citing the related academic papers listed under references.
+type: software
+title: "CUFSM: Constrained and Unconstrained Finite Strip Method"
+abstract: >-
+  CUFSM provides elastic buckling analysis of thin-walled member
+  cross-sections using the finite strip method. It supports signature
+  curve analysis for idealized end conditions, general end boundary
+  conditions through series approximations, the constrained finite strip
+  method (cFSM) for modal identification, the force-based constrained
+  finite strip method (fcFSM), and free vibration analysis.
+version: "5.75"
+doi: 10.5281/zenodo.17771486
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/thinwalled/cufsm-git"
+url: "https://www.ce.jhu.edu/cufsm"
 authors:
   - family-names: Schafer
     given-names: Benjamin W.
-    orcid: 0000-0002-5375-3511
+    orcid: "https://orcid.org/0000-0002-5375-3511"
+    affiliation: Johns Hopkins University
   - family-names: Ádány
-    given-names: Sandor
+    given-names: Sándor
   - family-names: Li
     given-names: Zhanjie
   - family-names: Jin
     given-names: Sheng
+  - family-names: Akchurin
+    given-names: Damir
+    affiliation: Johns Hopkins University
+  - family-names: Kumar
+    given-names: Rajshri
+    affiliation: Johns Hopkins University
 keywords:
   - cold-formed steel
   - finite strip method
-  - buckling analysis
+  - elastic buckling
+  - structural stability
   - structural engineering
-  - constrained finite strip
-date-released: 2025-01-16  # date of last update to this CFF file
-url: https://github.com/thinwalled/cufsm-git  # Replace with your GitHub repository URL
+  - constrained finite strip method
 references:
-  - type: article
+  - type: conference-paper
     authors:
-      - family-names: Schafer
-        given-names: Benjamin W.
       - family-names: Li
         given-names: Zhanjie
-    title: >
-      Buckling analysis of cold-formed steel members with general boundary conditions using CUFSM:
-      conventional and constrained finite strip methods
-    journal: Proceedings of the 20th International Specialty Conference on Cold-Formed Steel Structures
+      - family-names: Schafer
+        given-names: Benjamin W.
+    title: >-
+      Buckling analysis of cold-formed steel members with general boundary
+      conditions using CUFSM: conventional and constrained finite strip methods
+    collection-title: >-
+      Proceedings of the 20th International Specialty Conference on
+      Cold-Formed Steel Structures
+    conference:
+      name: 20th International Specialty Conference on Cold-Formed Steel Structures
+      city: St. Louis
+      region: Missouri
+      country: US
     year: 2010
     month: 11
-    pages: 17-32
-    url: https://scholarsmine.mst.edu/isccss/20iccfss/20iccfss-session1/2/
-  - type: article
+    start: 17
+    end: 32
+    url: "https://scholarsmine.mst.edu/isccss/20iccfss/20iccfss-session1/2/"
+  - type: conference-paper
     authors:
       - family-names: Schafer
         given-names: Benjamin W.
       - family-names: Ádány
-        given-names: Sandor
-    title: >
+        given-names: Sándor
+    title: >-
       Buckling analysis of cold-formed steel members using CUFSM:
       conventional and constrained finite strip methods
-    journal: Proceedings of the Eighteenth International Specialty Conference on Cold-Formed Steel Structures
+    collection-title: >-
+      Proceedings of the Eighteenth International Specialty Conference on
+      Cold-Formed Steel Structures
+    conference:
+      name: 18th International Specialty Conference on Cold-Formed Steel Structures
+      city: Orlando
+      region: Florida
+      country: US
     year: 2006
     month: 10
-    pages: 39-54
-    url: https://scholarsmine.mst.edu/isccss/18iccfss/18iccfss-session1/2/
-  - type: article
+    start: 39
+    end: 54
+    url: "https://scholarsmine.mst.edu/isccss/18iccfss/18iccfss-session1/2/"
+  - type: conference-paper
     authors:
       - family-names: Jin
         given-names: Sheng
       - family-names: Ádány
-        given-names: Sandor
+        given-names: Sándor
       - family-names: Schafer
         given-names: Benjamin W.
-    title: >
+    title: >-
       Constrained Finite Strip Method: kinematic- and force-based approaches
-    journal: Proceedings of the Annual Stability Conference, Structural Stability Research Council
+    collection-title: >-
+      Proceedings of the Annual Stability Conference, Structural Stability
+      Research Council
+    conference:
+      name: SSRC Annual Stability Conference 2024
+      city: San Antonio
+      region: Texas
+      country: US
     year: 2024
-    month: 4
-    url: https://aisc.s3-us-east-2.amazonaws.com/SSRC/2024/Jin_et_al_SSRC_2024.pdf
+    month: 3
+    url: "https://aisc.s3-us-east-2.amazonaws.com/SSRC/2024/Jin_et_al_SSRC_2024.pdf"
