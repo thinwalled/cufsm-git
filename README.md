@@ -18,6 +18,10 @@ Note installation of the matlab toolbox or app version will place an icon for cu
 
 Software is open source and distributed under [MIT license](https://github.com/thinwalled/cufsm-git/blob/main/LICENSE).
 
+## Referencing
+
+Schafer B.W., Ádány S., Li Z., Jin S., Akchurin D., Kumar R. (2026). CUFSM: Constrained and Unconstrained Finite Strip Method (version 5.75). DOI: 10.5281/zenodo.17771486 or use CITATION.cff file as provided.
+
 ## Help and Support
 
 For assistance with the package, please raise an issue on the Github Issues page. Please use the appropriate labels to indicate the specific functionality you are inquiring about.
