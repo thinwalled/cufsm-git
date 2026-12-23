@@ -20,7 +20,7 @@ Software is open source and distributed under [MIT license](https://github.com/t
 
 ## Referencing
 
-Schafer B.W., Ádány S., Li Z., Jin S., Akchurin D., Kumar R. (2026). CUFSM: Constrained and Unconstrained Finite Strip Method (version 5.75). DOI: 10.5281/zenodo.17771486 or use CITATION.cff file as provided.
+Schafer B.W., Ádány S., Li Z., Jin S., Akchurin D., Kumar R. (2026). CUFSM: Constrained and Unconstrained Finite Strip Method. DOI: 10.5281/zenodo.17771486 or use CITATION.cff file as provided.
 
 ## Help and Support
 
